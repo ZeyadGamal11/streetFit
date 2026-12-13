@@ -1,0 +1,129 @@
+/* StreetFit Custom Theme */
+:root {
+  --bg-dark: #1A1A1A;
+  --bg-darker: #111111;
+  --bg-card: #2A2A2A;
+  --accent-orange: #FF4500;
+  --accent-orange-hover: #E03E00;
+  --text-light: #F5F5F5;
+  --text-muted: #A0A0A0;
+}
+
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin-bottom: 60px;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Custom Buttons */
+.btn-street {
+  background-color: var(--accent-orange);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+  padding: 0.5rem 1.5rem;
+}
+
+.btn-street:hover {
+  background-color: var(--accent-orange-hover);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 69, 0, 0.3);
+}
+
+.btn-street-outline {
+  background-color: transparent;
+  color: var(--accent-orange);
+  border: 2px solid var(--accent-orange);
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.btn-street-outline:hover {
+  background-color: var(--accent-orange);
+  color: #fff;
+}
+
+/* Cards */
+.card-street {
+  background-color: var(--bg-card);
+  border: 1px solid #333;
+  color: var(--text-light);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-street:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Forms */
+.form-control-street {
+  background-color: #222;
+  border: 1px solid #444;
+  color: white;
+}
+
+.form-control-street:focus {
+  background-color: #222;
+  color: white;
+  border-color: var(--accent-orange);
+  box-shadow: 0 0 0 0.25rem rgba(255, 69, 0, 0.25);
+}
+
+/* Navigation */
+.navbar-street {
+  background-color: var(--bg-darker) !important;
+  border-bottom: 2px solid var(--accent-orange);
+}
+
+.navbar-street .navbar-brand {
+  color: var(--accent-orange);
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.navbar-street .nav-link {
+  color: var(--text-light) !important;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-street .nav-link:hover {
+  color: var(--accent-orange) !important;
+}
+
+/* Overrides for Bootstrap focus */
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem var(--bg-dark), 0 0 0 0.25rem var(--accent-orange);
+}

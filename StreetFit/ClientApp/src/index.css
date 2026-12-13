@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-500: #14b8a6;
+  --color-brand-900: #134e4a;
+}
+
+body {
+  background-color: var(--color-gray-900);
+  color: white;
+  font-family: sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
